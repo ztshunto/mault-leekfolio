@@ -420,6 +420,8 @@
     "profileHandleInvalid": "Use {{min}} to {{max}} lowercase letters, numbers and hyphens, starting and ending with a letter or number.",
     "profileHandleReserved": "That handle is reserved. Pick another.",
     "lookingForTooManyCards": "List up to {{max}} cards.",
+    "masterSetCardsRequired": "Add at least one card.",
+    "masterSetTooManyCards": "A master set holds up to {{max}} cards. Remove some to save.",
     "shortLinkTargetInvalid": "Enter a full http:// or https:// URL.",
     "orderBinCatchAll": "The last bin catches every other card, so pick another one.",
     "catalogSourcesRequired": "Pick at least one collection or storage location.",

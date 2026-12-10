@@ -424,6 +424,11 @@ Install, updates and privileges:
 - Guests read it only on trade links (`.../trade-offers/looking-for`) and shop catalogs (`/public/shop-catalog/looking-for`) through `loadPublicLookingForCards`, which answers an empty list while the flag is off for that org (staff rollout alone shows nothing publicly). Cards are `TradeOfferCardOption`s, so a guest adds one straight to an offer.
 - Owner trade screens (web `TradeLookingForUpdate`, Expo the same) match received cards to the list by exact printing through shared `lookingForCardsInTrade` and only ever remove them on the owner's press (with Undo), never automatically.
 
+### Master sets
+
+- Per-org lists (flag `masterSets`, web only so far) of catalog card and finish slots in `org_settings.master_sets`, written only by `/master-sets` (owner/admin, 200 with an `errorCode`, never 403) under a row lock, never by `PUT /org-settings`. Ownership is never stored: it is counted from inventory on every read through shared `withOwnedMasterSetCounts`.
+- A slot's `finish` is `nonfoil`, a foil type, or `any` for a card whose catalog entry lists no finishes; stamps (1st Edition) don't get their own slots.
+
 ### Trades
 
 - Offers only on trade links. The guest is `X-Guest-Key` (stored hashed); wanted cards are snapshotted at send. Optional bearer via `optionalVerifiedUserId` (invalid means anonymous, never 401).

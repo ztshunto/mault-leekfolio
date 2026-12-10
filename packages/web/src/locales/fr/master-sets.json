@@ -1,0 +1,71 @@
+{
+  "title": "Master set",
+  "description": "Suivez chaque impression recherchée et voyez ce qui manque.",
+  "new": "Nouveau master set",
+  "edit": "Modifier",
+  "saved": "Master set enregistré",
+  "deleted": "Master set supprimé",
+  "progress": "{{owned}} sur {{total}} possédées",
+  "complete": "Vous possédez toutes les cartes de ce set.",
+  "noneOwned": "Aucune de ces cartes n'est encore dans vos collections.",
+  "managersOnly": "Seuls les propriétaires et administrateurs de l'organisation peuvent créer et modifier les master sets.",
+  "empty": {
+    "title": "Aucun master set",
+    "description": "Créez-en un pour suivre toutes les impressions d'une carte ou une extension entière."
+  },
+  "filter": {
+    "label": "Afficher les cartes",
+    "all": "Toutes ({{count}})",
+    "missing": "Manquantes ({{count}})",
+    "owned": "Possédées ({{count}})"
+  },
+  "finish": {
+    "any": "Toutes finitions",
+    "nonfoil": "Normale"
+  },
+  "slot": {
+    "owned": "Possédées : {{count}}",
+    "missing": "Manquante"
+  },
+  "editor": {
+    "title": "Modifier le master set",
+    "detailsHeading": "Détails",
+    "name": "Nom",
+    "namePlaceholder": "Toutes les impressions d'une carte",
+    "cardsHeading": "Cartes",
+    "cardsDescription": "{{current}} sur {{max}}. Chaque finition compte comme une carte à part : retirez celles que vous ne collectionnez pas.",
+    "empty": "Recherchez une carte pour ajouter ses impressions.",
+    "removeCard": "Retirer {{name}}, {{printing}}, {{finish}}",
+    "save": "Enregistrer"
+  },
+  "search": {
+    "game": "Jeu",
+    "language": "Langue",
+    "label": "Rechercher des cartes",
+    "placeholder": "Nom de la carte",
+    "results_one": "{{count}} carte trouvée",
+    "results_other": "{{count}} cartes trouvées",
+    "tooManyResults": "Affichage des {{count}} premières cartes. Précisez la recherche pour voir les autres.",
+    "addAll_one": "Ajouter {{count}} carte affichée",
+    "addAll_other": "Ajouter les {{count}} cartes affichées",
+    "add": "Ajouter",
+    "added": "Ajoutée",
+    "addCard": "Ajouter {{name}}, {{printing}}"
+  },
+  "delete": {
+    "action": "Supprimer le master set",
+    "title": "Supprimer {{name}} ?",
+    "description": "Seule la liste est supprimée. Les cartes de vos collections restent en place."
+  },
+  "errors": {
+    "loadFailed": "Impossible de charger vos master sets.",
+    "saveFailed": "Impossible d'enregistrer le master set. Réessayez.",
+    "deleteFailed": "Impossible de supprimer le master set. Réessayez.",
+    "searchFailed": "La recherche de cartes a échoué. Réessayez.",
+    "forbidden": "Seuls les propriétaires et administrateurs de l'organisation peuvent modifier les master sets.",
+    "invalid": "Vérifiez le nom et les cartes, puis réessayez.",
+    "unavailable": "Les master sets ne sont pas encore disponibles.",
+    "notFound": "Ce master set n'existe plus.",
+    "tooManySets": "Vous avez atteint la limite de master sets. Supprimez-en un pour en ajouter un autre."
+  }
+}

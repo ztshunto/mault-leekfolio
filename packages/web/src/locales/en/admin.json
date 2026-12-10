@@ -1046,6 +1046,10 @@
       "cardBackDetection": {
         "name": "Card back detection",
         "description": "Recognizes face-down cards from the card back photos staff upload on each game, so they skip the full search and text reading and are marked unmatched right away, on the web app, the mobile app and Raspberry Pi hosts."
+      },
+      "masterSets": {
+        "name": "Master sets",
+        "description": "Adds a Master sets tab to the Library. Owners and admins build a list of catalog cards, such as every printing of one Pokémon across English and Japanese sets, with each finish counted on its own. The list shows which ones are in the organization's collections and which are missing. Desktop and mobile web; not in the mobile app yet."
       }
     }
   },

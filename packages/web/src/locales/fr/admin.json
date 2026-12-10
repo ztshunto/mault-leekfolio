@@ -1046,6 +1046,10 @@
       "cardBackDetection": {
         "name": "Détection du dos des cartes",
         "description": "Reconnaît les cartes face cachée grâce aux photos de dos que l'équipe importe pour chaque jeu, afin qu'elles sautent la recherche complète et la lecture du texte et soient aussitôt marquées non reconnues, sur l'application web, l'application mobile et les hôtes Raspberry Pi."
+      },
+      "masterSets": {
+        "name": "Master sets",
+        "description": "Ajoute un onglet Master sets à la bibliothèque. Les propriétaires et administrateurs composent une liste de cartes du catalogue, par exemple toutes les impressions d'un Pokémon dans les extensions anglaises et japonaises, chaque finition comptant séparément. La liste montre les cartes présentes dans les collections de l'organisation et celles qui manquent. Web sur ordinateur et mobile, pas encore dans l'application mobile."
       }
     }
   },

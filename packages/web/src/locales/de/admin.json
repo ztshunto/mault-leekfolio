@@ -1046,6 +1046,10 @@
       "cardBackDetection": {
         "name": "Kartenrückseiten erkennen",
         "description": "Erkennt verdeckt liegende Karten anhand der Rückseitenfotos, die das Team für jedes Spiel hochlädt, damit sie die vollständige Suche und Texterkennung überspringen und sofort als nicht erkannt gelten, in der Web-App, der mobilen App und auf Raspberry-Pi-Hosts."
+      },
+      "masterSets": {
+        "name": "Master-Sets",
+        "description": "Ergänzt die Bibliothek um den Tab Master-Sets. Inhaber und Admins stellen eine Liste von Katalogkarten zusammen, zum Beispiel jeden Druck eines Pokémon aus englischen und japanischen Sets, wobei jede Ausführung einzeln zählt. Die Liste zeigt, welche Karten in den Sammlungen der Organisation sind und welche fehlen. Desktop- und mobile Webversion, noch nicht in der mobilen App."
       }
     }
   },
