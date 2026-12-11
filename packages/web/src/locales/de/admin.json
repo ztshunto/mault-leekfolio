@@ -1111,6 +1111,10 @@
       "phoneUnmatchedScans": {
         "name": "Scans ohne Treffer am Handy",
         "description": "Auf Handys (in der mobilen App und im mobilen Web): Mit verbundenem Sortierer pausiert das Scannen, wenn 2 Karten nacheinander keinen Treffer haben, damit Position, Licht oder Sammlung geprüft werden können, bevor es weitergeht (eine erkannte Karte setzt die Zählung zurück). Beim Scannen von Hand ohne Sortierer werden Karten ohne Treffer ignoriert: Nichts wird gespeichert oder aufgelistet, und man versucht es einfach noch einmal."
+      },
+      "masterSets": {
+        "name": "Master-Sets",
+        "description": "Ergänzt die Bibliothek um den Tab Master-Sets. Inhaber und Admins stellen eine Liste von Katalogkarten zusammen, zum Beispiel jeden Druck eines Pokémon aus englischen und japanischen Sets, wobei jede Ausführung einzeln zählt. Die Liste zeigt, welche Karten in den Sammlungen der Organisation sind und welche fehlen. Desktop- und mobile Webversion, noch nicht in der mobilen App."
       }
     }
   },

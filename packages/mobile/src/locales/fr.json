@@ -4268,6 +4268,8 @@
     "profileHandleInvalid": "Utilisez de {{min}} à {{max}} lettres minuscules, chiffres et tirets, en commençant et en finissant par une lettre ou un chiffre.",
     "profileHandleReserved": "Cet identifiant est réservé. Choisissez-en un autre.",
     "lookingForTooManyCards": "La liste contient au maximum {{max}} cartes. Retirez-en pour enregistrer.",
+    "masterSetCardsRequired": "Ajoutez au moins une carte.",
+    "masterSetTooManyCards": "Un master set contient au maximum {{max}} cartes. Retirez-en pour enregistrer.",
     "shortLinkCodeReserved": "Ce code est réservé. Choisissez-en un autre.",
     "shortLinkTargetInvalid": "Saisissez une URL complète en http:// ou https://.",
     "orderBinCatchAll": "Le dernier bac reçoit toutes les autres cartes, choisis-en un autre.",

@@ -1,0 +1,71 @@
+{
+  "title": "Master set",
+  "description": "Track every printing you want and see what's missing.",
+  "new": "New master set",
+  "edit": "Edit",
+  "saved": "Master set saved",
+  "deleted": "Master set deleted",
+  "progress": "{{owned}} of {{total}} owned",
+  "complete": "You own every card in this set.",
+  "noneOwned": "None of these cards are in your collections yet.",
+  "managersOnly": "Only organization owners and admins can create and edit master sets.",
+  "empty": {
+    "title": "No master sets yet",
+    "description": "Create one to track every printing of a card or a whole set."
+  },
+  "filter": {
+    "label": "Show cards",
+    "all": "All ({{count}})",
+    "missing": "Missing ({{count}})",
+    "owned": "Owned ({{count}})"
+  },
+  "finish": {
+    "any": "Any finish",
+    "nonfoil": "Regular"
+  },
+  "slot": {
+    "owned": "Owned: {{count}}",
+    "missing": "Missing"
+  },
+  "editor": {
+    "title": "Edit master set",
+    "detailsHeading": "Details",
+    "name": "Name",
+    "namePlaceholder": "Every printing of one card",
+    "cardsHeading": "Cards",
+    "cardsDescription": "{{current}} of {{max}}. Each finish counts as its own card, so remove the ones you don't collect.",
+    "empty": "Search for a card to add its printings.",
+    "removeCard": "Remove {{name}}, {{printing}}, {{finish}}",
+    "save": "Save"
+  },
+  "search": {
+    "game": "Game",
+    "language": "Language",
+    "label": "Search cards",
+    "placeholder": "Card name",
+    "results_one": "{{count}} card found",
+    "results_other": "{{count}} cards found",
+    "tooManyResults": "Showing the first {{count}} cards. Search for something more specific to see the rest.",
+    "addAll_one": "Add {{count}} listed card",
+    "addAll_other": "Add all {{count}} listed cards",
+    "add": "Add",
+    "added": "Added",
+    "addCard": "Add {{name}}, {{printing}}"
+  },
+  "delete": {
+    "action": "Delete master set",
+    "title": "Delete {{name}}?",
+    "description": "This removes the list only. Cards in your collections stay where they are."
+  },
+  "errors": {
+    "loadFailed": "Couldn't load your master sets.",
+    "saveFailed": "Couldn't save the master set. Try again.",
+    "deleteFailed": "Couldn't delete the master set. Try again.",
+    "searchFailed": "Couldn't search for cards. Try again.",
+    "forbidden": "Only organization owners and admins can edit master sets.",
+    "invalid": "Check the name and cards, then try again.",
+    "unavailable": "Master sets aren't available yet.",
+    "notFound": "This master set no longer exists.",
+    "tooManySets": "You've reached the limit of master sets. Delete one to add another."
+  }
+}

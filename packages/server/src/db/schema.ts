@@ -1947,6 +1947,7 @@ export const orgSettings = pgTable(
     sellConfig: jsonb("sell_config"),
     businessPermissions: jsonb("business_permissions"),
     lookingForCards: jsonb("looking_for_cards"),
+    masterSets: jsonb("master_sets"),
     discordGuildId: text("discord_guild_id"),
     discordLinkCode: text("discord_link_code"),
     discordLinkCodeExpiresAt: timestamp("discord_link_code_expires_at"),

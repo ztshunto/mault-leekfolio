@@ -1111,6 +1111,10 @@
       "phoneUnmatchedScans": {
         "name": "Scans sans correspondance sur téléphone",
         "description": "Sur téléphone (l'application mobile et le web mobile) : connecté à une trieuse, le scan se met en pause quand 2 cartes d'affilée n'ont pas de correspondance, pour vérifier la position de la carte, l'éclairage ou la collection avant de continuer (une carte reconnue remet le compteur à zéro). En scan à la main sans trieuse, les cartes sans correspondance sont ignorées : rien n'est enregistré ni listé, et il suffit de réessayer."
+      },
+      "masterSets": {
+        "name": "Master sets",
+        "description": "Ajoute un onglet Master sets à la bibliothèque. Les propriétaires et administrateurs composent une liste de cartes du catalogue, par exemple toutes les impressions d'un Pokémon dans les extensions anglaises et japonaises, chaque finition comptant séparément. La liste montre les cartes présentes dans les collections de l'organisation et celles qui manquent. Web sur ordinateur et mobile, pas encore dans l'application mobile."
       }
     }
   },

@@ -66,6 +66,8 @@ export const FORM_VALIDATION_MESSAGE_KEYS = [
   "profileHandleInvalid",
   "profileHandleReserved",
   "lookingForTooManyCards",
+  "masterSetCardsRequired",
+  "masterSetTooManyCards",
   "wifiSsidRequired",
   "wifiSsidTooLong",
   "wifiPassword",

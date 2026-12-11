@@ -48,6 +48,12 @@ import {
   TRADE_OFFER_PATH,
   TRADES_PATH,
 } from "@/lib/constants/trade-offers";
+import {
+  MASTER_SETS_PATH,
+  MASTER_SET_EDIT_ROUTE_PATH,
+  MASTER_SET_NEW_PATH,
+  MASTER_SET_ROUTE_PATH,
+} from "@/lib/constants/master-sets";
 import { STATS_PATH } from "@/lib/constants/stats";
 import { CATALOG_CARD_ROUTE_PATH, SEARCH_PATH } from "@/lib/constants/search";
 import { CONTROL_CARDS_PATH } from "@/lib/constants/control-cards";
@@ -351,6 +357,15 @@ const InPersonTradePage = lazyRoute(
 const TradeOfferRoutePage = lazyRoute(() => import("@/app/routes/app/trade-offer"));
 const SentTradeOfferRoutePage = lazyRoute(
   () => import("@/app/routes/app/sent-trade-offer"),
+);
+const MasterSetsPage = lazyRoute(
+  withNamespaces(() => import("@/app/routes/app/master-sets"), ["master-sets"]),
+);
+const MasterSetRoutePage = lazyRoute(
+  withNamespaces(() => import("@/app/routes/app/master-set"), ["master-sets"]),
+);
+const MasterSetEditorRoutePage = lazyRoute(
+  withNamespaces(() => import("@/app/routes/app/master-set-editor"), ["master-sets"]),
 );
 const StoragePickListPage = lazyRoute(
   withNamespaces(
@@ -924,6 +939,22 @@ export const routes: RouteObject[] = [
               {
                 path: SENT_TRADE_OFFER_PATH,
                 element: <SentTradeOfferRoutePage />,
+              },
+              {
+                path: MASTER_SETS_PATH,
+                element: <MasterSetsPage />,
+              },
+              {
+                path: MASTER_SET_NEW_PATH,
+                element: <MasterSetEditorRoutePage />,
+              },
+              {
+                path: MASTER_SET_ROUTE_PATH,
+                element: <MasterSetRoutePage />,
+              },
+              {
+                path: MASTER_SET_EDIT_ROUTE_PATH,
+                element: <MasterSetEditorRoutePage />,
               },
               {
                 path: STORAGE_PICK_LIST_PATH,

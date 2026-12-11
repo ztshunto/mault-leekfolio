@@ -1111,6 +1111,10 @@
       "phoneUnmatchedScans": {
         "name": "Phone unmatched scans",
         "description": "On phones (the mobile app and mobile web): while connected to a sorter, scanning pauses after 2 cards in a row don't match, so the user can check the card position, lighting or collection before going on (a matched card resets the count). While hand-scanning with no sorter, unmatched cards are ignored: nothing is saved or listed, and the user just tries again."
+      },
+      "masterSets": {
+        "name": "Master sets",
+        "description": "Adds a Master sets tab to the Library. Owners and admins build a list of catalog cards, such as every printing of one Pokémon across English and Japanese sets, with each finish counted on its own. The list shows which ones are in the organization's collections and which are missing. Desktop and mobile web; not in the mobile app yet."
       }
     }
   },

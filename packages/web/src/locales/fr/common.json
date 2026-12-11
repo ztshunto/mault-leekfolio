@@ -423,6 +423,8 @@
     "profileHandleInvalid": "Utilisez de {{min}} à {{max}} lettres minuscules, chiffres et tirets, en commençant et en finissant par une lettre ou un chiffre.",
     "profileHandleReserved": "Cet identifiant est réservé. Choisissez-en un autre.",
     "lookingForTooManyCards": "Indiquez au maximum {{max}} cartes.",
+    "masterSetCardsRequired": "Ajoutez au moins une carte.",
+    "masterSetTooManyCards": "Un master set contient au maximum {{max}} cartes. Retirez-en pour enregistrer.",
     "shortLinkTargetInvalid": "Saisissez une URL complète en http:// ou https://.",
     "orderBinCatchAll": "Le dernier bac reçoit toutes les autres cartes, choisis-en un autre.",
     "catalogSourcesRequired": "Choisis au moins une collection ou un emplacement.",

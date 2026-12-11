@@ -1,0 +1,71 @@
+{
+  "title": "Master-Set",
+  "description": "Verfolge jeden gewünschten Druck und sieh, was fehlt.",
+  "new": "Neues Master-Set",
+  "edit": "Bearbeiten",
+  "saved": "Master-Set gespeichert",
+  "deleted": "Master-Set gelöscht",
+  "progress": "{{owned}} von {{total}} vorhanden",
+  "complete": "Du besitzt jede Karte dieses Sets.",
+  "noneOwned": "Keine dieser Karten ist bisher in deinen Sammlungen.",
+  "managersOnly": "Nur Inhaber und Admins der Organisation können Master-Sets erstellen und bearbeiten.",
+  "empty": {
+    "title": "Noch keine Master-Sets",
+    "description": "Erstelle eines, um jeden Druck einer Karte oder ein ganzes Set zu verfolgen."
+  },
+  "filter": {
+    "label": "Karten anzeigen",
+    "all": "Alle ({{count}})",
+    "missing": "Fehlend ({{count}})",
+    "owned": "Vorhanden ({{count}})"
+  },
+  "finish": {
+    "any": "Jede Ausführung",
+    "nonfoil": "Normal"
+  },
+  "slot": {
+    "owned": "Vorhanden: {{count}}",
+    "missing": "Fehlt"
+  },
+  "editor": {
+    "title": "Master-Set bearbeiten",
+    "detailsHeading": "Details",
+    "name": "Name",
+    "namePlaceholder": "Jeder Druck einer Karte",
+    "cardsHeading": "Karten",
+    "cardsDescription": "{{current}} von {{max}}. Jede Ausführung zählt als eigene Karte. Entferne die, die du nicht sammelst.",
+    "empty": "Suche eine Karte, um ihre Drucke hinzuzufügen.",
+    "removeCard": "{{name}}, {{printing}}, {{finish}} entfernen",
+    "save": "Speichern"
+  },
+  "search": {
+    "game": "Spiel",
+    "language": "Sprache",
+    "label": "Karten suchen",
+    "placeholder": "Kartenname",
+    "results_one": "{{count}} Karte gefunden",
+    "results_other": "{{count}} Karten gefunden",
+    "tooManyResults": "Die ersten {{count}} Karten werden angezeigt. Suche genauer, um die übrigen zu sehen.",
+    "addAll_one": "{{count}} gefundene Karte hinzufügen",
+    "addAll_other": "Alle {{count}} gefundenen Karten hinzufügen",
+    "add": "Hinzufügen",
+    "added": "Hinzugefügt",
+    "addCard": "{{name}}, {{printing}} hinzufügen"
+  },
+  "delete": {
+    "action": "Master-Set löschen",
+    "title": "{{name}} löschen?",
+    "description": "Nur die Liste wird entfernt. Die Karten in deinen Sammlungen bleiben erhalten."
+  },
+  "errors": {
+    "loadFailed": "Deine Master-Sets konnten nicht geladen werden.",
+    "saveFailed": "Das Master-Set konnte nicht gespeichert werden. Versuche es erneut.",
+    "deleteFailed": "Das Master-Set konnte nicht gelöscht werden. Versuche es erneut.",
+    "searchFailed": "Die Kartensuche ist fehlgeschlagen. Versuche es erneut.",
+    "forbidden": "Nur Inhaber und Admins der Organisation können Master-Sets bearbeiten.",
+    "invalid": "Prüfe Name und Karten und versuche es erneut.",
+    "unavailable": "Master-Sets sind noch nicht verfügbar.",
+    "notFound": "Dieses Master-Set gibt es nicht mehr.",
+    "tooManySets": "Du hast die Höchstzahl an Master-Sets erreicht. Lösche eines, um ein weiteres anzulegen."
+  }
+}
