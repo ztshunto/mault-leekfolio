@@ -1115,6 +1115,10 @@
       "masterSets": {
         "name": "Master sets",
         "description": "Ajoute un onglet Master sets à la bibliothèque. Les propriétaires et administrateurs composent une liste de cartes du catalogue, par exemple toutes les impressions d'un Pokémon dans les extensions anglaises et japonaises, chaque finition comptant séparément. La liste montre les cartes présentes dans les collections de l'organisation et celles qui manquent. Web sur ordinateur et mobile, pas encore dans l'application mobile."
+      },
+      "gradedSlabs": {
+        "name": "Slabs gradés",
+        "description": "Ajoute un onglet Slabs à la bibliothèque. Les propriétaires et administrateurs ajoutent des cartes gradées (PSA, BGS, CGC et autres) comme éléments distincts, avec leur note, leur numéro de certificat et une valeur saisie à la main. Un slab occupe l'emplacement de sa carte dans les master sets. Web sur ordinateur et mobile, pas encore dans l'application mobile."
       }
     }
   },

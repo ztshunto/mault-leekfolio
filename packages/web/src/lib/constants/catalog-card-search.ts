@@ -1,0 +1,5 @@
+export const CATALOG_CARD_SEARCH_QUERY_KEY = "catalog-card-search";
+export const CATALOG_CARD_SEARCH_DEFAULT_LANGUAGE = "en";
+export const CATALOG_CARD_SEARCH_MIN_LENGTH = 2;
+export const CATALOG_CARD_SEARCH_QUERY_MAX_LENGTH = 100;
+export const CATALOG_CARD_SEARCH_PAGES_MAX = 5;

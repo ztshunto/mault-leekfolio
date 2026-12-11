@@ -66,6 +66,7 @@
     "storage": "Storage",
     "trades": "Trades",
     "masterSets": "Master sets",
+    "slabs": "Slabs",
     "searchPlaceholder": "Search collections",
     "noSearchResultsTitle": "No collections found",
     "noSearchResultsDescription": "Try a different name.",

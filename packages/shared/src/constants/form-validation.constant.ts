@@ -68,6 +68,7 @@ export const FORM_VALIDATION_MESSAGE_KEYS = [
   "lookingForTooManyCards",
   "masterSetCardsRequired",
   "masterSetTooManyCards",
+  "gradedSlabCardRequired",
   "wifiSsidRequired",
   "wifiSsidTooLong",
   "wifiPassword",

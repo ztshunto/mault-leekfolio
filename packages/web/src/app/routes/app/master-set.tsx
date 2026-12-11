@@ -5,7 +5,7 @@ import { useBilling } from "@/features/billing/api/use-billing";
 import { useFeatureFlag } from "@/features/feature-flags/api/use-feature-flag";
 import { useMasterSet } from "@/features/master-sets/api/use-master-set";
 import { MasterSetDetailView } from "@/features/master-sets/components/master-set-detail-view";
-import { MasterSetPage } from "@/features/master-sets/components/master-set-page";
+import { LibraryDetailPage } from "@/components/library-detail-page";
 import {
   MASTER_SETS_PATH,
   MASTER_SET_GRID_CLASS,
@@ -29,7 +29,7 @@ export default function MasterSetRoutePage() {
   }
 
   return (
-    <MasterSetPage title={t("title")} backTo={MASTER_SETS_PATH}>
+    <LibraryDetailPage title={t("title")} backTo={MASTER_SETS_PATH}>
       {masterSetQuery.isError ? (
         <LoadErrorCallout
           message={t("errors.loadFailed")}
@@ -44,6 +44,6 @@ export default function MasterSetRoutePage() {
       ) : (
         <EmptyState icon={IconListCheck} title={t("errors.notFound")} />
       )}
-    </MasterSetPage>
+    </LibraryDetailPage>
   );
 }

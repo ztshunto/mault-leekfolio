@@ -1,0 +1,51 @@
+{
+  "title": "Slabs",
+  "description": "Graded cards, each with its own value.",
+  "new": "Add slab",
+  "saved": "Slab saved",
+  "deleted": "Slab deleted",
+  "summary_one": "{{count}} slab, worth {{total}}",
+  "summary_other": "{{count}} slabs, worth {{total}}",
+  "otherCurrency_one": "({{count}} slab priced in another currency isn't included.)",
+  "otherCurrency_other": "({{count}} slabs priced in another currency aren't included.)",
+  "gradeLabel": "{{grader}} {{grade}}",
+  "graderOther": "Other",
+  "cert": "Cert {{certNumber}}",
+  "editSlab": "Edit {{name}}, {{grade}}",
+  "managersOnly": "Only organization owners and admins can add and edit slabs.",
+  "empty": {
+    "title": "No slabs yet",
+    "description": "Add your graded cards to track what each one is worth."
+  },
+  "editor": {
+    "title": "Edit slab",
+    "cardHeading": "Card",
+    "cardDescription": "Search for the card, then pick the finish of the copy in the slab.",
+    "changeCard": "Change card",
+    "chooseCard": "Choose {{name}}, {{printing}}, {{finish}}",
+    "gradeHeading": "Grade",
+    "grader": "Grader",
+    "grade": "Grade",
+    "certNumber": "Cert number",
+    "certNumberPlaceholder": "Optional",
+    "valueHeading": "Value",
+    "price": "Value ({{currency}})",
+    "priceHint": "What the slab is worth to you. Leave it empty if you don't know yet.",
+    "save": "Save"
+  },
+  "delete": {
+    "action": "Delete",
+    "title": "Delete this slab?",
+    "description": "This removes the slab from Leekfolio only."
+  },
+  "errors": {
+    "loadFailed": "Couldn't load your slabs.",
+    "saveFailed": "Couldn't save the slab. Try again.",
+    "deleteFailed": "Couldn't delete the slab. Try again.",
+    "forbidden": "Only organization owners and admins can edit slabs.",
+    "invalid": "Check the card, grade and value, then try again.",
+    "unavailable": "Slabs aren't available yet.",
+    "notFound": "This slab no longer exists.",
+    "tooManySlabs": "You've reached the limit of slabs. Delete one to add another."
+  }
+}

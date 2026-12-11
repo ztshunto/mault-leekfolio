@@ -3,6 +3,7 @@ import { useFeatureFlag } from "@/features/feature-flags/api/use-feature-flag";
 import { usePendingTradeOffers } from "@/features/trade-offers/api/trade-offers";
 import { useIsMobile } from "@/hooks/use-is-mobile";
 import { COLLECTIONS_PATH } from "@/lib/constants/collections";
+import { GRADED_SLABS_PATH } from "@/lib/constants/graded-slabs";
 import { MASTER_SETS_PATH } from "@/lib/constants/master-sets";
 import { LIBRARY_PATH } from "@/lib/constants/nav";
 import { STORAGE_PATH } from "@/lib/constants/storage";
@@ -17,11 +18,13 @@ export function LibraryViewTabs({ value }: LibraryViewTabsProps) {
   const isMobile = useIsMobile();
   const pendingTradeOffers = usePendingTradeOffers();
   const showsMasterSets = useFeatureFlag("masterSets");
+  const showsSlabs = useFeatureFlag("gradedSlabs");
   const pathByView: Record<LibraryView, string> = {
     collections: isMobile ? LIBRARY_PATH : COLLECTIONS_PATH,
     storage: STORAGE_PATH,
     trades: TRADES_PATH,
     masterSets: MASTER_SETS_PATH,
+    slabs: GRADED_SLABS_PATH,
   };
   return (
     <ViewTabs
@@ -34,6 +37,7 @@ export function LibraryViewTabs({ value }: LibraryViewTabsProps) {
         ...(showsMasterSets
           ? [{ key: "masterSets" as const, label: t("library.masterSets") }]
           : []),
+        ...(showsSlabs ? [{ key: "slabs" as const, label: t("library.slabs") }] : []),
       ]}
       value={value}
       onChange={(next) => navigate(pathByView[next])}

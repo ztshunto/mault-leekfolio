@@ -19,10 +19,6 @@
     "missing": "Missing ({{count}})",
     "owned": "Owned ({{count}})"
   },
-  "finish": {
-    "any": "Any finish",
-    "nonfoil": "Regular"
-  },
   "slot": {
     "owned": "Owned: {{count}}",
     "missing": "Missing"
@@ -39,13 +35,6 @@
     "save": "Save"
   },
   "search": {
-    "game": "Game",
-    "language": "Language",
-    "label": "Search cards",
-    "placeholder": "Card name",
-    "results_one": "{{count}} card found",
-    "results_other": "{{count}} cards found",
-    "tooManyResults": "Showing the first {{count}} cards. Search for something more specific to see the rest.",
     "addAll_one": "Add {{count}} listed card",
     "addAll_other": "Add all {{count}} listed cards",
     "add": "Add",
@@ -61,7 +50,6 @@
     "loadFailed": "Couldn't load your master sets.",
     "saveFailed": "Couldn't save the master set. Try again.",
     "deleteFailed": "Couldn't delete the master set. Try again.",
-    "searchFailed": "Couldn't search for cards. Try again.",
     "forbidden": "Only organization owners and admins can edit master sets.",
     "invalid": "Check the name and cards, then try again.",
     "unavailable": "Master sets aren't available yet.",

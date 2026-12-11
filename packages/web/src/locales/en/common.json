@@ -425,6 +425,7 @@
     "lookingForTooManyCards": "List up to {{max}} cards.",
     "masterSetCardsRequired": "Add at least one card.",
     "masterSetTooManyCards": "A master set holds up to {{max}} cards. Remove some to save.",
+    "gradedSlabCardRequired": "Choose a card for this slab.",
     "shortLinkTargetInvalid": "Enter a full http:// or https:// URL.",
     "orderBinCatchAll": "The last bin catches every other card, so pick another one.",
     "catalogSourcesRequired": "Pick at least one collection or storage location.",
@@ -1103,5 +1104,19 @@
     "halloween": "Halloween",
     "thanksgiving": "Thanksgiving",
     "christmas": "Christmas"
+  },
+  "catalogCardSearch": {
+    "game": "Game",
+    "language": "Language",
+    "label": "Search cards",
+    "placeholder": "Card name",
+    "results_one": "{{count}} card found",
+    "results_other": "{{count}} cards found",
+    "tooManyResults": "Showing the first {{count}} cards. Search for something more specific to see the rest.",
+    "failed": "Couldn't search for cards. Try again."
+  },
+  "cardFinish": {
+    "any": "Any finish",
+    "nonfoil": "Regular"
   }
 }

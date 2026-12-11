@@ -425,6 +425,7 @@
     "lookingForTooManyCards": "Indiquez au maximum {{max}} cartes.",
     "masterSetCardsRequired": "Ajoutez au moins une carte.",
     "masterSetTooManyCards": "Un master set contient au maximum {{max}} cartes. Retirez-en pour enregistrer.",
+    "gradedSlabCardRequired": "Choisissez une carte pour ce slab.",
     "shortLinkTargetInvalid": "Saisissez une URL complète en http:// ou https://.",
     "orderBinCatchAll": "Le dernier bac reçoit toutes les autres cartes, choisis-en un autre.",
     "catalogSourcesRequired": "Choisis au moins une collection ou un emplacement.",
@@ -1103,5 +1104,19 @@
     "halloween": "Halloween",
     "thanksgiving": "Thanksgiving",
     "christmas": "Noël"
+  },
+  "catalogCardSearch": {
+    "game": "Jeu",
+    "language": "Langue",
+    "label": "Rechercher des cartes",
+    "placeholder": "Nom de la carte",
+    "results_one": "{{count}} carte trouvée",
+    "results_other": "{{count}} cartes trouvées",
+    "tooManyResults": "Affichage des {{count}} premières cartes. Précisez la recherche pour voir les autres.",
+    "failed": "La recherche de cartes a échoué. Réessayez."
+  },
+  "cardFinish": {
+    "any": "Toutes finitions",
+    "nonfoil": "Normale"
   }
 }
