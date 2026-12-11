@@ -1,5 +1,5 @@
 {
-  "id": "d0c47057-121c-4ffa-9ede-2750a89c9d09",
+  "id": "6386e7bc-4254-46f7-ae8e-bbac2ee8b6b1",
   "prevId": "11a6a3cc-25c9-47a9-a737-91d533431858",
   "version": "7",
   "dialect": "postgresql",
@@ -8706,12 +8706,6 @@
           "primaryKey": false,
           "notNull": false
         },
-        "master_sets": {
-          "name": "master_sets",
-          "type": "jsonb",
-          "primaryKey": false,
-          "notNull": false
-        },
         "discord_guild_id": {
           "name": "discord_guild_id",
           "type": "text",
@@ -9275,6 +9269,13 @@
           "type": "integer",
           "primaryKey": false,
           "notNull": true
+        },
+        "disabled_data_sections": {
+          "name": "disabled_data_sections",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'{}'::text[]"
         },
         "updated_at": {
           "name": "updated_at",
