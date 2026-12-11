@@ -1,5 +1,6 @@
 import {
   MASTER_SETS_MAX,
+  gradedSlabsAsOwnedCopies,
   lookingForCardKey,
   ownedMasterSetSlotCount,
   storedMasterSetSchema,
@@ -17,6 +18,7 @@ import { eq, sql } from "drizzle-orm";
 import type { Transaction } from "../db";
 import { orgSettings } from "../db/schema";
 import { logActivity } from "./activity-log";
+import { readGradedSlabs } from "./graded-slabs";
 import type { AuditRecorder } from "./interfaces/audit";
 import type { MasterSetOwnedRow } from "./interfaces/master-sets";
 import { inventoryCardSql } from "./inventory-sql";
@@ -157,7 +159,10 @@ export async function loadMasterSetOwnedCopies(
       AND ${inventoryCardSql(sql`cc.intake_lot_id`)}
     GROUP BY 1, 2, 3, 4, 5
   `);
-  return result.rows.map((row) => ({
+  const slabCopies = gradedSlabsAsOwnedCopies(
+    (await readGradedSlabs(tx, orgId)).filter((slab) => cardIds.includes(slab.cardId)),
+  );
+  const inventoryCopies = result.rows.map((row) => ({
     gameKey: row.game_key,
     lang: row.lang,
     cardId: row.card_id,
@@ -165,6 +170,7 @@ export async function loadMasterSetOwnedCopies(
     foilType: row.foil_type,
     copies: Number(row.copies),
   }));
+  return [...inventoryCopies, ...slabCopies];
 }
 
 export async function loadMasterSetSummaries(

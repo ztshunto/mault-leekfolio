@@ -5,6 +5,10 @@ import {
   MASTER_SET_NONFOIL_FINISH,
   MASTER_SET_SLOTS_MAX,
   addMasterSetSlots,
+  formatSlabGrade,
+  gradedSlabInputSchema,
+  gradedSlabsAsOwnedCopies,
+  gradedSlabsTotalPrice,
   masterSetFinishesOfCard,
   masterSetInputSchema,
   ownedMasterSetSlotCount,
@@ -93,4 +97,49 @@ test("a master set needs a name and at least one card, and stores only reference
   assert.deepEqual(parsed.success && parsed.data, { name: "Leeks", slots: [slot("a", "Holo")] });
   assert.equal(masterSetInputSchema.safeParse({ name: " ", slots: [card] }).success, false);
   assert.equal(masterSetInputSchema.safeParse({ name: "Leeks", slots: [] }).success, false);
+});
+
+test("a graded slab fills the spot of its card and finish", () => {
+  const slabs = gradedSlabsAsOwnedCopies([
+    { gameKey: "pokemon", lang: "en", cardId: "a", finish: "Holo" },
+    { gameKey: "pokemon", lang: "en", cardId: "b", finish: MASTER_SET_NONFOIL_FINISH },
+  ]);
+  const counted = withOwnedMasterSetCounts(
+    [slot("a", "Holo"), slot("a", "Reverse Holo"), slot("b", MASTER_SET_NONFOIL_FINISH)],
+    slabs,
+  );
+  assert.deepEqual(counted.map((entry) => entry.ownedCount), [1, 0, 1]);
+});
+
+test("slab totals skip unpriced slabs and other currencies", () => {
+  assert.equal(
+    gradedSlabsTotalPrice(
+      [
+        { price: 120.5, currency: "USD" },
+        { price: null, currency: "USD" },
+        { price: 99, currency: "EUR" },
+        { price: 30, currency: "USD" },
+      ],
+      "USD",
+    ),
+    150.5,
+  );
+  assert.equal(formatSlabGrade(9.5), "9.5");
+  assert.equal(formatSlabGrade(10), "10");
+});
+
+test("a slab needs a valid grader, a whole or half grade and a non-negative price", () => {
+  const slab = {
+    ...slot("a", "Holo"),
+    grader: "PSA",
+    grade: 9.5,
+    certNumber: " 12345 ",
+    price: 40,
+  };
+  const parsed = gradedSlabInputSchema.safeParse(slab);
+  assert.equal(parsed.success && parsed.data.certNumber, "12345");
+  assert.equal(gradedSlabInputSchema.safeParse({ ...slab, grade: 9.3 }).success, false);
+  assert.equal(gradedSlabInputSchema.safeParse({ ...slab, grader: "Beckett" }).success, false);
+  assert.equal(gradedSlabInputSchema.safeParse({ ...slab, price: -1 }).success, false);
+  assert.equal(gradedSlabInputSchema.safeParse({ ...slab, price: null }).success, true);
 });

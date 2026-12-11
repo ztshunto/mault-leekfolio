@@ -1,0 +1,51 @@
+{
+  "title": "Slabs",
+  "description": "Gegradete Karten, jede mit eigenem Wert.",
+  "new": "Slab hinzufügen",
+  "saved": "Slab gespeichert",
+  "deleted": "Slab gelöscht",
+  "summary_one": "{{count}} Slab im Wert von {{total}}",
+  "summary_other": "{{count}} Slabs im Wert von {{total}}",
+  "otherCurrency_one": "({{count}} Slab mit Preis in einer anderen Währung ist nicht enthalten.)",
+  "otherCurrency_other": "({{count}} Slabs mit Preis in einer anderen Währung sind nicht enthalten.)",
+  "gradeLabel": "{{grader}} {{grade}}",
+  "graderOther": "Andere",
+  "cert": "Zertifikat {{certNumber}}",
+  "editSlab": "{{name}}, {{grade}} bearbeiten",
+  "managersOnly": "Nur Inhaber und Admins der Organisation können Slabs hinzufügen und bearbeiten.",
+  "empty": {
+    "title": "Noch keine Slabs",
+    "description": "Füge deine gegradeten Karten hinzu, um ihren Wert zu verfolgen."
+  },
+  "editor": {
+    "title": "Slab bearbeiten",
+    "cardHeading": "Karte",
+    "cardDescription": "Suche die Karte und wähle dann die Ausführung des Exemplars im Slab.",
+    "changeCard": "Karte ändern",
+    "chooseCard": "{{name}}, {{printing}}, {{finish}} wählen",
+    "gradeHeading": "Grade",
+    "grader": "Grading-Firma",
+    "grade": "Grade",
+    "certNumber": "Zertifikatsnummer",
+    "certNumberPlaceholder": "Optional",
+    "valueHeading": "Wert",
+    "price": "Wert ({{currency}})",
+    "priceHint": "Was der Slab für dich wert ist. Lass das Feld leer, wenn du es noch nicht weißt.",
+    "save": "Speichern"
+  },
+  "delete": {
+    "action": "Löschen",
+    "title": "Diesen Slab löschen?",
+    "description": "Der Slab wird nur aus Leekfolio entfernt."
+  },
+  "errors": {
+    "loadFailed": "Deine Slabs konnten nicht geladen werden.",
+    "saveFailed": "Der Slab konnte nicht gespeichert werden. Versuche es erneut.",
+    "deleteFailed": "Der Slab konnte nicht gelöscht werden. Versuche es erneut.",
+    "forbidden": "Nur Inhaber und Admins der Organisation können Slabs bearbeiten.",
+    "invalid": "Prüfe Karte, Grade und Wert und versuche es erneut.",
+    "unavailable": "Slabs sind noch nicht verfügbar.",
+    "notFound": "Diesen Slab gibt es nicht mehr.",
+    "tooManySlabs": "Du hast die Höchstzahl an Slabs erreicht. Lösche einen, um einen weiteren hinzuzufügen."
+  }
+}

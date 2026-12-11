@@ -16,6 +16,7 @@ export const ROUTE_LOADED_NAMESPACES: readonly string[] = [
   "legal",
   "machines",
   "master-sets",
+  "graded-slabs",
   "matchValidations",
   "notifications",
   "org-profile",

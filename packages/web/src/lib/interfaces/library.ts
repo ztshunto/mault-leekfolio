@@ -2,7 +2,7 @@ import type { ValueChange } from "@magic-vault/shared";
 import type { LIBRARY_COLLECTION_SORTS } from "@/lib/constants/library";
 import type { ReactNode } from "react";
 
-export type LibraryView = "collections" | "storage" | "trades" | "masterSets";
+export type LibraryView = "collections" | "storage" | "trades" | "masterSets" | "slabs";
 
 export interface LibraryViewTabsProps {
   value: LibraryView;
@@ -58,4 +58,12 @@ export interface LibraryCollectionSelectionBarProps {
   allSelected: boolean;
   onToggleAll: () => void;
   onFinished: () => void;
+}
+
+export interface LibraryDetailPageProps {
+  title: string;
+  description?: string;
+  backTo: string;
+  actions?: ReactNode;
+  children: ReactNode;
 }

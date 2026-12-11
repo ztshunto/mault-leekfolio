@@ -1,0 +1,1 @@
+ALTER TABLE "org_settings" ADD COLUMN "graded_slabs" jsonb;

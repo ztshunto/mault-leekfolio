@@ -1,0 +1,51 @@
+{
+  "title": "Slabs",
+  "description": "Cartes gradées, chacune avec sa propre valeur.",
+  "new": "Ajouter un slab",
+  "saved": "Slab enregistré",
+  "deleted": "Slab supprimé",
+  "summary_one": "{{count}} slab, d'une valeur de {{total}}",
+  "summary_other": "{{count}} slabs, d'une valeur de {{total}}",
+  "otherCurrency_one": "({{count}} slab évalué dans une autre devise n'est pas compté.)",
+  "otherCurrency_other": "({{count}} slabs évalués dans une autre devise ne sont pas comptés.)",
+  "gradeLabel": "{{grader}} {{grade}}",
+  "graderOther": "Autre",
+  "cert": "Certificat {{certNumber}}",
+  "editSlab": "Modifier {{name}}, {{grade}}",
+  "managersOnly": "Seuls les propriétaires et administrateurs de l'organisation peuvent ajouter et modifier des slabs.",
+  "empty": {
+    "title": "Aucun slab",
+    "description": "Ajoutez vos cartes gradées pour suivre leur valeur."
+  },
+  "editor": {
+    "title": "Modifier le slab",
+    "cardHeading": "Carte",
+    "cardDescription": "Recherchez la carte, puis choisissez la finition de l'exemplaire dans le slab.",
+    "changeCard": "Changer de carte",
+    "chooseCard": "Choisir {{name}}, {{printing}}, {{finish}}",
+    "gradeHeading": "Note",
+    "grader": "Société de grading",
+    "grade": "Note",
+    "certNumber": "Numéro de certificat",
+    "certNumberPlaceholder": "Facultatif",
+    "valueHeading": "Valeur",
+    "price": "Valeur ({{currency}})",
+    "priceHint": "Ce que vaut le slab selon vous. Laissez vide si vous ne savez pas encore.",
+    "save": "Enregistrer"
+  },
+  "delete": {
+    "action": "Supprimer",
+    "title": "Supprimer ce slab ?",
+    "description": "Le slab est seulement retiré de Leekfolio."
+  },
+  "errors": {
+    "loadFailed": "Impossible de charger vos slabs.",
+    "saveFailed": "Impossible d'enregistrer le slab. Réessayez.",
+    "deleteFailed": "Impossible de supprimer le slab. Réessayez.",
+    "forbidden": "Seuls les propriétaires et administrateurs de l'organisation peuvent modifier les slabs.",
+    "invalid": "Vérifiez la carte, la note et la valeur, puis réessayez.",
+    "unavailable": "Les slabs ne sont pas encore disponibles.",
+    "notFound": "Ce slab n'existe plus.",
+    "tooManySlabs": "Vous avez atteint la limite de slabs. Supprimez-en un pour en ajouter un autre."
+  }
+}

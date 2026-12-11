@@ -49,6 +49,11 @@ import {
   TRADES_PATH,
 } from "@/lib/constants/trade-offers";
 import {
+  GRADED_SLABS_PATH,
+  GRADED_SLAB_EDIT_ROUTE_PATH,
+  GRADED_SLAB_NEW_PATH,
+} from "@/lib/constants/graded-slabs";
+import {
   MASTER_SETS_PATH,
   MASTER_SET_EDIT_ROUTE_PATH,
   MASTER_SET_NEW_PATH,
@@ -366,6 +371,12 @@ const MasterSetRoutePage = lazyRoute(
 );
 const MasterSetEditorRoutePage = lazyRoute(
   withNamespaces(() => import("@/app/routes/app/master-set-editor"), ["master-sets"]),
+);
+const GradedSlabsPage = lazyRoute(
+  withNamespaces(() => import("@/app/routes/app/graded-slabs"), ["graded-slabs"]),
+);
+const GradedSlabEditorRoutePage = lazyRoute(
+  withNamespaces(() => import("@/app/routes/app/graded-slab-editor"), ["graded-slabs"]),
 );
 const StoragePickListPage = lazyRoute(
   withNamespaces(
@@ -939,6 +950,18 @@ export const routes: RouteObject[] = [
               {
                 path: SENT_TRADE_OFFER_PATH,
                 element: <SentTradeOfferRoutePage />,
+              },
+              {
+                path: GRADED_SLABS_PATH,
+                element: <GradedSlabsPage />,
+              },
+              {
+                path: GRADED_SLAB_NEW_PATH,
+                element: <GradedSlabEditorRoutePage />,
+              },
+              {
+                path: GRADED_SLAB_EDIT_ROUTE_PATH,
+                element: <GradedSlabEditorRoutePage />,
               },
               {
                 path: MASTER_SETS_PATH,

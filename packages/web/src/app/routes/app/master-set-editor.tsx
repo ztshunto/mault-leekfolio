@@ -8,7 +8,7 @@ import { useFeatureFlag } from "@/features/feature-flags/api/use-feature-flag";
 import { masterSetListQueryOptions } from "@/features/master-sets/api/master-sets";
 import { useMasterSet } from "@/features/master-sets/api/use-master-set";
 import { MasterSetEditorForm } from "@/features/master-sets/components/master-set-editor-form";
-import { MasterSetPage } from "@/features/master-sets/components/master-set-page";
+import { LibraryDetailPage } from "@/components/library-detail-page";
 import {
   MASTER_SETS_PATH,
   MASTER_SET_EDITOR_SKELETON_SECTIONS,
@@ -52,11 +52,11 @@ export default function MasterSetEditorRoutePage() {
     );
 
   return (
-    <MasterSetPage
+    <LibraryDetailPage
       title={t(isNew ? "new" : "editor.title")}
       backTo={masterSetId ? masterSetPath(masterSetId) : MASTER_SETS_PATH}
     >
       {content}
-    </MasterSetPage>
+    </LibraryDetailPage>
   );
 }

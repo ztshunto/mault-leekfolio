@@ -1115,6 +1115,10 @@
       "masterSets": {
         "name": "Master sets",
         "description": "Adds a Master sets tab to the Library. Owners and admins build a list of catalog cards, such as every printing of one Pokémon across English and Japanese sets, with each finish counted on its own. The list shows which ones are in the organization's collections and which are missing. Desktop and mobile web; not in the mobile app yet."
+      },
+      "gradedSlabs": {
+        "name": "Graded slabs",
+        "description": "Adds a Slabs tab to the Library. Owners and admins add graded cards (PSA, BGS, CGC and others) as separate items with their grade, cert number and a value they enter, and a slab fills its card's spot in master sets. Desktop and mobile web; not in the mobile app yet."
       }
     }
   },

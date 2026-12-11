@@ -434,6 +434,11 @@ Install, updates and privileges:
 - Per-org lists (flag `masterSets`, web only so far) of catalog card and finish slots in `org_settings.master_sets`, written only by `/master-sets` (owner/admin, 200 with an `errorCode`, never 403) under a row lock, never by `PUT /org-settings`. Ownership is never stored: it is counted from inventory on every read through shared `withOwnedMasterSetCounts`.
 - A slot's `finish` is `nonfoil`, a foil type, or `any` for a card whose catalog entry lists no finishes; stamps (1st Edition) don't get their own slots.
 
+### Graded slabs
+
+- Per-org list (flag `gradedSlabs`, web only so far, `GRADED_SLABS_MAX`) in `org_settings.graded_slabs`, written only by `/graded-slabs` (owner/admin, 200 with an `errorCode`, never 403) under a row lock. A slab is a catalog card and finish plus grader, grade, cert number and a typed-in price; no source supplies graded prices yet.
+- A slab's price is stored in the org's price-source currency at save time (server-side); totals count only slabs in the current currency. Slabs count as owned copies in master sets (`gradedSlabsAsOwnedCopies`), never in collection values or stats.
+
 ### Trades
 
 - Offers only on trade links. The guest is `X-Guest-Key` (stored hashed); wanted cards are snapshotted at send. Optional bearer via `optionalVerifiedUserId` (invalid means anonymous, never 401).

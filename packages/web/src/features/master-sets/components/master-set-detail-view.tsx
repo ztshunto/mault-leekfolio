@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { useOrg } from "@/features/companies/api/use-organization";
 import { deleteMasterSet, masterSetKeys } from "@/features/master-sets/api/master-sets";
-import { MasterSetPage } from "@/features/master-sets/components/master-set-page";
+import { LibraryDetailPage } from "@/components/library-detail-page";
 import { MasterSetSlotGrid } from "@/features/master-sets/components/master-set-slot-grid";
 import { MASTER_SETS_PATH, masterSetEditPath } from "@/lib/constants/master-sets";
 import type { MasterSetDetailViewProps, MasterSetSlotFilter } from "@/lib/interfaces/master-sets";
@@ -47,7 +47,7 @@ export function MasterSetDetailView({ masterSet }: MasterSetDetailViewProps) {
   };
 
   return (
-    <MasterSetPage
+    <LibraryDetailPage
       title={masterSet.name}
       description={progress}
       backTo={MASTER_SETS_PATH}
@@ -101,6 +101,6 @@ export function MasterSetDetailView({ masterSet }: MasterSetDetailViewProps) {
         description={t("delete.description")}
         onConfirm={() => void remove()}
       />
-    </MasterSetPage>
+    </LibraryDetailPage>
   );
 }

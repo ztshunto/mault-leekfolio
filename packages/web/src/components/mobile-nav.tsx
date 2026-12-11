@@ -14,6 +14,7 @@ import {
   ORDERS_PATH,
 } from "@/lib/constants/business";
 import { STORAGE_PATH } from "@/lib/constants/storage";
+import { GRADED_SLABS_PATH } from "@/lib/constants/graded-slabs";
 import { MASTER_SETS_PATH } from "@/lib/constants/master-sets";
 import { TRADES_PATH } from "@/lib/constants/trade-offers";
 import type {
@@ -134,6 +135,7 @@ export function MobileNav() {
           pathname.startsWith(STORAGE_PATH) ||
           pathname.startsWith(TRADES_PATH) ||
           pathname.startsWith(MASTER_SETS_PATH) ||
+          pathname.startsWith(GRADED_SLABS_PATH) ||
           pathname.startsWith(`${COLLECTIONS_PATH}/`)
         }
       />

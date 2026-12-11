@@ -1,5 +1,5 @@
 import { CardImage } from "@/components/card-image";
-import { useFinishLabel } from "@/features/master-sets/api/use-finish-label";
+import { useFinishLabel } from "@/hooks/use-finish-label";
 import { MASTER_SET_GRID_CLASS } from "@/lib/constants/master-sets";
 import type { MasterSetSlotGridProps } from "@/lib/interfaces/master-sets";
 import { cn } from "@/lib/utils";

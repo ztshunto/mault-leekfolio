@@ -2,15 +2,15 @@ import { MobilePageHeader } from "@/components/mobile-page-header";
 import { PageHeader } from "@/components/page-header";
 import { useIsMobile } from "@/hooks/use-is-mobile";
 import { MOBILE_PAGE_BODY_CLASS } from "@/lib/constants/nav";
-import type { MasterSetPageProps } from "@/lib/interfaces/master-sets";
+import type { LibraryDetailPageProps } from "@/lib/interfaces/library";
 
-export function MasterSetPage({
+export function LibraryDetailPage({
   title,
   description,
   backTo,
   actions,
   children,
-}: MasterSetPageProps) {
+}: LibraryDetailPageProps) {
   const isMobile = useIsMobile();
 
   if (isMobile) {

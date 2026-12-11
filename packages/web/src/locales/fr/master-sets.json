@@ -19,10 +19,6 @@
     "missing": "Manquantes ({{count}})",
     "owned": "Possédées ({{count}})"
   },
-  "finish": {
-    "any": "Toutes finitions",
-    "nonfoil": "Normale"
-  },
   "slot": {
     "owned": "Possédées : {{count}}",
     "missing": "Manquante"
@@ -39,13 +35,6 @@
     "save": "Enregistrer"
   },
   "search": {
-    "game": "Jeu",
-    "language": "Langue",
-    "label": "Rechercher des cartes",
-    "placeholder": "Nom de la carte",
-    "results_one": "{{count}} carte trouvée",
-    "results_other": "{{count}} cartes trouvées",
-    "tooManyResults": "Affichage des {{count}} premières cartes. Précisez la recherche pour voir les autres.",
     "addAll_one": "Ajouter {{count}} carte affichée",
     "addAll_other": "Ajouter les {{count}} cartes affichées",
     "add": "Ajouter",
@@ -61,7 +50,6 @@
     "loadFailed": "Impossible de charger vos master sets.",
     "saveFailed": "Impossible d'enregistrer le master set. Réessayez.",
     "deleteFailed": "Impossible de supprimer le master set. Réessayez.",
-    "searchFailed": "La recherche de cartes a échoué. Réessayez.",
     "forbidden": "Seuls les propriétaires et administrateurs de l'organisation peuvent modifier les master sets.",
     "invalid": "Vérifiez le nom et les cartes, puis réessayez.",
     "unavailable": "Les master sets ne sont pas encore disponibles.",

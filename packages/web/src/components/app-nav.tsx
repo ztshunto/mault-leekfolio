@@ -37,6 +37,7 @@ import type {
   NavSubItemProps,
 } from "@/lib/interfaces/nav";
 import { STORAGE_PATH } from "@/lib/constants/storage";
+import { GRADED_SLABS_PATH } from "@/lib/constants/graded-slabs";
 import { MASTER_SETS_PATH } from "@/lib/constants/master-sets";
 import { TRADES_PATH, tradeOfferPath } from "@/lib/constants/trade-offers";
 import { storageLocationsQueryOptions } from "@/features/storage/api/storage-locations";
@@ -461,7 +462,7 @@ export function AppNav() {
     },
     {
       to: COLLECTIONS_PATH,
-      activePaths: [STORAGE_PATH, TRADES_PATH, MASTER_SETS_PATH],
+      activePaths: [STORAGE_PATH, TRADES_PATH, MASTER_SETS_PATH, GRADED_SLABS_PATH],
       icon: <IconAlbum size={16} />,
       label: t("nav.library"),
       badge: hasLiveSessions,

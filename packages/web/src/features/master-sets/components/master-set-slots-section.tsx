@@ -3,7 +3,7 @@ import { EmptyState } from "@/components/empty-state";
 import { SettingsSection } from "@/components/settings-section";
 import { Button } from "@/components/ui/button";
 import { FieldError } from "@/components/ui/field";
-import { useFinishLabel } from "@/features/master-sets/api/use-finish-label";
+import { useFinishLabel } from "@/hooks/use-finish-label";
 import { MasterSetCardSearch } from "@/features/master-sets/components/master-set-card-search";
 import type { MasterSetSlotsSectionProps } from "@/lib/interfaces/master-sets";
 import {
